@@ -1,0 +1,1839 @@
+{
+  "runs": [
+    {
+      "run_index": 1,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2774925,
+      "algorithm_time_us": 1235972,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 1235665,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 2,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2774490,
+      "algorithm_time_us": 1235998,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235691,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 3,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2775507,
+      "algorithm_time_us": 1236020,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235713,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 4,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2849454,
+      "algorithm_time_us": 1235970,
+      "algorithm_breakdown_us": {
+        "start_us": 276,
+        "process_us": 1235660,
+        "finish_us": 34
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 5,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2775205,
+      "algorithm_time_us": 1235979,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 1235672,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 6,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2775366,
+      "algorithm_time_us": 1236005,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235698,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 7,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2775473,
+      "algorithm_time_us": 1236024,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 1235717,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 8,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2771355,
+      "algorithm_time_us": 1235868,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235561,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 9,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2775233,
+      "algorithm_time_us": 1235936,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235629,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 10,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2775591,
+      "algorithm_time_us": 1235957,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235650,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 11,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2845755,
+      "algorithm_time_us": 1235972,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235664,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 12,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2775921,
+      "algorithm_time_us": 1235973,
+      "algorithm_breakdown_us": {
+        "start_us": 276,
+        "process_us": 1235665,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 13,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2776114,
+      "algorithm_time_us": 1235890,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235583,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 14,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2777995,
+      "algorithm_time_us": 1236009,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235701,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 15,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2777234,
+      "algorithm_time_us": 1235961,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235654,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 16,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2775996,
+      "algorithm_time_us": 1235966,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 1235660,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 17,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2774732,
+      "algorithm_time_us": 1236052,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235744,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 18,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2777021,
+      "algorithm_time_us": 1236030,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 1235723,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 19,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2776928,
+      "algorithm_time_us": 1235974,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235667,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 20,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2775532,
+      "algorithm_time_us": 1236019,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 1235712,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 21,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2774908,
+      "algorithm_time_us": 1236004,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235697,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 22,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2774642,
+      "algorithm_time_us": 1235971,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235664,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 23,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2773417,
+      "algorithm_time_us": 1235979,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235671,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 24,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2807290,
+      "algorithm_time_us": 1236014,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235706,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 25,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2774840,
+      "algorithm_time_us": 1235936,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 1235630,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 26,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2775510,
+      "algorithm_time_us": 1235952,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235644,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 27,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2772724,
+      "algorithm_time_us": 1235976,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235668,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 28,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2775073,
+      "algorithm_time_us": 1235959,
+      "algorithm_breakdown_us": {
+        "start_us": 276,
+        "process_us": 1235651,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 29,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2776661,
+      "algorithm_time_us": 1236019,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235711,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 30,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2775233,
+      "algorithm_time_us": 1235999,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235691,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 31,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2775118,
+      "algorithm_time_us": 1235972,
+      "algorithm_breakdown_us": {
+        "start_us": 276,
+        "process_us": 1235663,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 32,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2774380,
+      "algorithm_time_us": 1235951,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235643,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 33,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2775028,
+      "algorithm_time_us": 1235931,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235623,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 34,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2775260,
+      "algorithm_time_us": 1235955,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 1235649,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 35,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2773827,
+      "algorithm_time_us": 1235979,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235672,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 36,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2773057,
+      "algorithm_time_us": 1236006,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235698,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 37,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2775241,
+      "algorithm_time_us": 1235931,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235624,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 38,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2776445,
+      "algorithm_time_us": 1235978,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235671,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 39,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2776010,
+      "algorithm_time_us": 1235971,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235662,
+        "finish_us": 34
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 40,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2776813,
+      "algorithm_time_us": 1236001,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 1235694,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 41,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2774281,
+      "algorithm_time_us": 1235970,
+      "algorithm_breakdown_us": {
+        "start_us": 276,
+        "process_us": 1235662,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 42,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2773242,
+      "algorithm_time_us": 1236028,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235720,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 43,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2775529,
+      "algorithm_time_us": 1236013,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235706,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 44,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2775769,
+      "algorithm_time_us": 1235949,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235642,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 45,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2776960,
+      "algorithm_time_us": 1236041,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 1235734,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 46,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2774995,
+      "algorithm_time_us": 1235966,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 1235659,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 47,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2776250,
+      "algorithm_time_us": 1236019,
+      "algorithm_breakdown_us": {
+        "start_us": 277,
+        "process_us": 1235710,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 48,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2778242,
+      "algorithm_time_us": 1235915,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235606,
+        "finish_us": 34
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 49,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2773091,
+      "algorithm_time_us": 1235988,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235680,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 50,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2775876,
+      "algorithm_time_us": 1236039,
+      "algorithm_breakdown_us": {
+        "start_us": 276,
+        "process_us": 1235730,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 51,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2776498,
+      "algorithm_time_us": 1235956,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235649,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 52,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2774192,
+      "algorithm_time_us": 1235966,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 1235659,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 53,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2772537,
+      "algorithm_time_us": 1235959,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235652,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 54,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2774878,
+      "algorithm_time_us": 1236019,
+      "algorithm_breakdown_us": {
+        "start_us": 276,
+        "process_us": 1235710,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 55,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2777346,
+      "algorithm_time_us": 1236016,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235709,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 56,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2775505,
+      "algorithm_time_us": 1236004,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235697,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 57,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2778623,
+      "algorithm_time_us": 1235943,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235636,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 58,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2776133,
+      "algorithm_time_us": 1235963,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 1235657,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 59,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2776972,
+      "algorithm_time_us": 1235964,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235657,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 60,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2775126,
+      "algorithm_time_us": 1235966,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235658,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 61,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2777194,
+      "algorithm_time_us": 1235943,
+      "algorithm_breakdown_us": {
+        "start_us": 276,
+        "process_us": 1235635,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 62,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2775687,
+      "algorithm_time_us": 1235980,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235673,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 63,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2776288,
+      "algorithm_time_us": 1235978,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 1235672,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 64,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2776568,
+      "algorithm_time_us": 1236026,
+      "algorithm_breakdown_us": {
+        "start_us": 277,
+        "process_us": 1235716,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 65,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2776117,
+      "algorithm_time_us": 1236040,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 1235733,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 66,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2776141,
+      "algorithm_time_us": 1235940,
+      "algorithm_breakdown_us": {
+        "start_us": 276,
+        "process_us": 1235632,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 67,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2772859,
+      "algorithm_time_us": 1235967,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235660,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 68,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2776155,
+      "algorithm_time_us": 1235987,
+      "algorithm_breakdown_us": {
+        "start_us": 277,
+        "process_us": 1235677,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 69,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2773204,
+      "algorithm_time_us": 1235980,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 1235674,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 70,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2773611,
+      "algorithm_time_us": 1235943,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 1235637,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 71,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2775693,
+      "algorithm_time_us": 1236021,
+      "algorithm_breakdown_us": {
+        "start_us": 276,
+        "process_us": 1235712,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 72,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2775451,
+      "algorithm_time_us": 1235994,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235686,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 73,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2774777,
+      "algorithm_time_us": 1235928,
+      "algorithm_breakdown_us": {
+        "start_us": 276,
+        "process_us": 1235619,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 74,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2774444,
+      "algorithm_time_us": 1235969,
+      "algorithm_breakdown_us": {
+        "start_us": 277,
+        "process_us": 1235660,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 75,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2773611,
+      "algorithm_time_us": 1235991,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235684,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 76,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2776267,
+      "algorithm_time_us": 1235966,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 1235659,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 77,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2775011,
+      "algorithm_time_us": 1235964,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 1235658,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 78,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2775019,
+      "algorithm_time_us": 1236034,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235727,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 79,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2773697,
+      "algorithm_time_us": 1235953,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 1235645,
+        "finish_us": 34
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 80,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2776294,
+      "algorithm_time_us": 1235956,
+      "algorithm_breakdown_us": {
+        "start_us": 276,
+        "process_us": 1235647,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 81,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2775825,
+      "algorithm_time_us": 1235996,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235688,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 82,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2775728,
+      "algorithm_time_us": 1236024,
+      "algorithm_breakdown_us": {
+        "start_us": 277,
+        "process_us": 1235713,
+        "finish_us": 34
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 83,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2890544,
+      "algorithm_time_us": 1235919,
+      "algorithm_breakdown_us": {
+        "start_us": 277,
+        "process_us": 1235610,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 84,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2792485,
+      "algorithm_time_us": 1235963,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235656,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 85,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2775129,
+      "algorithm_time_us": 1235982,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 1235676,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 86,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2774240,
+      "algorithm_time_us": 1236016,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235708,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 87,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2775306,
+      "algorithm_time_us": 1235930,
+      "algorithm_breakdown_us": {
+        "start_us": 276,
+        "process_us": 1235621,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 88,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2775424,
+      "algorithm_time_us": 1236006,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235699,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 89,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2773483,
+      "algorithm_time_us": 1235899,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 1235593,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 90,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2776586,
+      "algorithm_time_us": 1236040,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235732,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 91,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2774984,
+      "algorithm_time_us": 1235999,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235691,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 92,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2774837,
+      "algorithm_time_us": 1235919,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235611,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 93,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2773411,
+      "algorithm_time_us": 1236001,
+      "algorithm_breakdown_us": {
+        "start_us": 277,
+        "process_us": 1235691,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 94,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2774917,
+      "algorithm_time_us": 1235925,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 1235619,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 95,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2778017,
+      "algorithm_time_us": 1235951,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 1235643,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 96,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2774713,
+      "algorithm_time_us": 1235957,
+      "algorithm_breakdown_us": {
+        "start_us": 276,
+        "process_us": 1235649,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 97,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2781655,
+      "algorithm_time_us": 1235909,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 1235602,
+        "finish_us": 33
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 98,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2776088,
+      "algorithm_time_us": 1235914,
+      "algorithm_breakdown_us": {
+        "start_us": 276,
+        "process_us": 1235604,
+        "finish_us": 34
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 99,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2775981,
+      "algorithm_time_us": 1235949,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 1235643,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 100,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "worst_case_8k.bin",
+      "output_path": "fodase.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2775652,
+      "algorithm_time_us": 1235971,
+      "algorithm_breakdown_us": {
+        "start_us": 276,
+        "process_us": 1235663,
+        "finish_us": 32
+      },
+      "process_calls": 8192
+    }
+  ],
+  "summary": {
+    "repeat_count": 100,
+    "transaction_time_us": {
+      "mean": 2778484,
+      "min": 2771355,
+      "max": 2890544,
+      "stddev": 15651
+    },
+    "algorithm_time_us": {
+      "mean": 1235976,
+      "min": 1235868,
+      "max": 1236052,
+      "stddev": 37
+    },
+    "algorithm_breakdown_us": {
+      "start_us": {
+        "mean": 275,
+        "min": 274,
+        "max": 277,
+        "stddev": 1
+      },
+      "process_us": {
+        "mean": 1235668,
+        "min": 1235561,
+        "max": 1235744,
+        "stddev": 37
+      },
+      "finish_us": {
+        "mean": 33,
+        "min": 32,
+        "max": 34,
+        "stddev": 1
+      }
+    }
+  }
+}

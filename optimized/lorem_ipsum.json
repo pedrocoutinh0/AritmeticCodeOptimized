@@ -1,0 +1,1839 @@
+{
+  "runs": [
+    {
+      "run_index": 1,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2095071,
+      "algorithm_time_us": 884946,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884647,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 2,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2093859,
+      "algorithm_time_us": 884887,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884587,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 3,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2095550,
+      "algorithm_time_us": 884955,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884654,
+        "finish_us": 26
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 4,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2089164,
+      "algorithm_time_us": 884922,
+      "algorithm_breakdown_us": {
+        "start_us": 276,
+        "process_us": 884622,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 5,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2094976,
+      "algorithm_time_us": 884900,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884600,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 6,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2094511,
+      "algorithm_time_us": 884952,
+      "algorithm_breakdown_us": {
+        "start_us": 277,
+        "process_us": 884651,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 7,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2102466,
+      "algorithm_time_us": 884946,
+      "algorithm_breakdown_us": {
+        "start_us": 277,
+        "process_us": 884645,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 8,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2103814,
+      "algorithm_time_us": 884991,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884691,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 9,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2169808,
+      "algorithm_time_us": 884907,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884607,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 10,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2097896,
+      "algorithm_time_us": 884857,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 884558,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 11,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2093599,
+      "algorithm_time_us": 884886,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884586,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 12,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2143370,
+      "algorithm_time_us": 884898,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884598,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 13,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2137774,
+      "algorithm_time_us": 884886,
+      "algorithm_breakdown_us": {
+        "start_us": 276,
+        "process_us": 884585,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 14,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2172854,
+      "algorithm_time_us": 884860,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884560,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 15,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2094335,
+      "algorithm_time_us": 884945,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884645,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 16,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2092622,
+      "algorithm_time_us": 884917,
+      "algorithm_breakdown_us": {
+        "start_us": 277,
+        "process_us": 884616,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 17,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2096552,
+      "algorithm_time_us": 884906,
+      "algorithm_breakdown_us": {
+        "start_us": 276,
+        "process_us": 884604,
+        "finish_us": 26
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 18,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2095406,
+      "algorithm_time_us": 884940,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884640,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 19,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2096728,
+      "algorithm_time_us": 884990,
+      "algorithm_breakdown_us": {
+        "start_us": 277,
+        "process_us": 884689,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 20,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2096113,
+      "algorithm_time_us": 884904,
+      "algorithm_breakdown_us": {
+        "start_us": 276,
+        "process_us": 884603,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 21,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2099433,
+      "algorithm_time_us": 884883,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 884585,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 22,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2095472,
+      "algorithm_time_us": 884916,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884617,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 23,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2093181,
+      "algorithm_time_us": 884874,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884575,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 24,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2094441,
+      "algorithm_time_us": 884849,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884549,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 25,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2098211,
+      "algorithm_time_us": 884908,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884609,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 26,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2095609,
+      "algorithm_time_us": 884988,
+      "algorithm_breakdown_us": {
+        "start_us": 277,
+        "process_us": 884687,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 27,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2095592,
+      "algorithm_time_us": 884858,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884558,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 28,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2096538,
+      "algorithm_time_us": 884901,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 884603,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 29,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2093576,
+      "algorithm_time_us": 884939,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884639,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 30,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2094297,
+      "algorithm_time_us": 884967,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884667,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 31,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2136376,
+      "algorithm_time_us": 884957,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 884659,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 32,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2094231,
+      "algorithm_time_us": 884921,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 884622,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 33,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2093167,
+      "algorithm_time_us": 884948,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884649,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 34,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2092240,
+      "algorithm_time_us": 884893,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 884595,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 35,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2095645,
+      "algorithm_time_us": 884969,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884670,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 36,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2095542,
+      "algorithm_time_us": 884874,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884575,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 37,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2097587,
+      "algorithm_time_us": 884951,
+      "algorithm_breakdown_us": {
+        "start_us": 277,
+        "process_us": 884649,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 38,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2095252,
+      "algorithm_time_us": 885018,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884719,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 39,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2097436,
+      "algorithm_time_us": 884937,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 884638,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 40,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2096409,
+      "algorithm_time_us": 884931,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884632,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 41,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2094898,
+      "algorithm_time_us": 884907,
+      "algorithm_breakdown_us": {
+        "start_us": 277,
+        "process_us": 884605,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 42,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2096646,
+      "algorithm_time_us": 884903,
+      "algorithm_breakdown_us": {
+        "start_us": 277,
+        "process_us": 884601,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 43,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2097899,
+      "algorithm_time_us": 884902,
+      "algorithm_breakdown_us": {
+        "start_us": 276,
+        "process_us": 884602,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 44,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2219913,
+      "algorithm_time_us": 884888,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884588,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 45,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2111557,
+      "algorithm_time_us": 884849,
+      "algorithm_breakdown_us": {
+        "start_us": 277,
+        "process_us": 884547,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 46,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2096882,
+      "algorithm_time_us": 884911,
+      "algorithm_breakdown_us": {
+        "start_us": 276,
+        "process_us": 884610,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 47,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2098420,
+      "algorithm_time_us": 884914,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884614,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 48,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2097447,
+      "algorithm_time_us": 884883,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884584,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 49,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2097013,
+      "algorithm_time_us": 884942,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884642,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 50,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2098443,
+      "algorithm_time_us": 884917,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884617,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 51,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2096169,
+      "algorithm_time_us": 884957,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 884658,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 52,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2094828,
+      "algorithm_time_us": 884931,
+      "algorithm_breakdown_us": {
+        "start_us": 277,
+        "process_us": 884630,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 53,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2096508,
+      "algorithm_time_us": 884966,
+      "algorithm_breakdown_us": {
+        "start_us": 277,
+        "process_us": 884664,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 54,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2097007,
+      "algorithm_time_us": 884930,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 884632,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 55,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2098077,
+      "algorithm_time_us": 884864,
+      "algorithm_breakdown_us": {
+        "start_us": 277,
+        "process_us": 884562,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 56,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2097891,
+      "algorithm_time_us": 884920,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 884622,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 57,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2095168,
+      "algorithm_time_us": 884921,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884621,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 58,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2103705,
+      "algorithm_time_us": 884947,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884648,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 59,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2095027,
+      "algorithm_time_us": 884889,
+      "algorithm_breakdown_us": {
+        "start_us": 276,
+        "process_us": 884588,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 60,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2094248,
+      "algorithm_time_us": 884946,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884646,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 61,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2093694,
+      "algorithm_time_us": 884826,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884527,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 62,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2095803,
+      "algorithm_time_us": 884884,
+      "algorithm_breakdown_us": {
+        "start_us": 276,
+        "process_us": 884583,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 63,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2095766,
+      "algorithm_time_us": 884913,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 884615,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 64,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2095610,
+      "algorithm_time_us": 884903,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884603,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 65,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2094873,
+      "algorithm_time_us": 884941,
+      "algorithm_breakdown_us": {
+        "start_us": 276,
+        "process_us": 884641,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 66,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2095430,
+      "algorithm_time_us": 884912,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884612,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 67,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2098440,
+      "algorithm_time_us": 884960,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 884662,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 68,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2098414,
+      "algorithm_time_us": 884972,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884673,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 69,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2094060,
+      "algorithm_time_us": 884919,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884619,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 70,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2097426,
+      "algorithm_time_us": 884960,
+      "algorithm_breakdown_us": {
+        "start_us": 276,
+        "process_us": 884659,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 71,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2094076,
+      "algorithm_time_us": 884877,
+      "algorithm_breakdown_us": {
+        "start_us": 276,
+        "process_us": 884577,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 72,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2094769,
+      "algorithm_time_us": 884920,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 884621,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 73,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2096807,
+      "algorithm_time_us": 884913,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884614,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 74,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2097026,
+      "algorithm_time_us": 884945,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884646,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 75,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2095906,
+      "algorithm_time_us": 884919,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884619,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 76,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2092225,
+      "algorithm_time_us": 884944,
+      "algorithm_breakdown_us": {
+        "start_us": 277,
+        "process_us": 884643,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 77,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2094824,
+      "algorithm_time_us": 884938,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 884639,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 78,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2099264,
+      "algorithm_time_us": 884877,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 884578,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 79,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2097421,
+      "algorithm_time_us": 884895,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884596,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 80,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2096499,
+      "algorithm_time_us": 884936,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 884637,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 81,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2093272,
+      "algorithm_time_us": 884985,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884686,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 82,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2095529,
+      "algorithm_time_us": 884925,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884626,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 83,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2097450,
+      "algorithm_time_us": 884861,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 884562,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 84,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2096422,
+      "algorithm_time_us": 884881,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884582,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 85,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2096445,
+      "algorithm_time_us": 884872,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884573,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 86,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2098519,
+      "algorithm_time_us": 884857,
+      "algorithm_breakdown_us": {
+        "start_us": 276,
+        "process_us": 884556,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 87,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2098383,
+      "algorithm_time_us": 884887,
+      "algorithm_breakdown_us": {
+        "start_us": 277,
+        "process_us": 884586,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 88,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2096649,
+      "algorithm_time_us": 884880,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884580,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 89,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2098045,
+      "algorithm_time_us": 884921,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 884623,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 90,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2093880,
+      "algorithm_time_us": 884968,
+      "algorithm_breakdown_us": {
+        "start_us": 277,
+        "process_us": 884666,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 91,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2097381,
+      "algorithm_time_us": 884879,
+      "algorithm_breakdown_us": {
+        "start_us": 277,
+        "process_us": 884578,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 92,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2096074,
+      "algorithm_time_us": 884943,
+      "algorithm_breakdown_us": {
+        "start_us": 277,
+        "process_us": 884642,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 93,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2092888,
+      "algorithm_time_us": 884873,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884573,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 94,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2092949,
+      "algorithm_time_us": 884882,
+      "algorithm_breakdown_us": {
+        "start_us": 277,
+        "process_us": 884580,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 95,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2092503,
+      "algorithm_time_us": 884918,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884618,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 96,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2097183,
+      "algorithm_time_us": 884917,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884618,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 97,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2101120,
+      "algorithm_time_us": 884880,
+      "algorithm_breakdown_us": {
+        "start_us": 275,
+        "process_us": 884580,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 98,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2095637,
+      "algorithm_time_us": 884896,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 884598,
+        "finish_us": 24
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 99,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2099034,
+      "algorithm_time_us": 884880,
+      "algorithm_breakdown_us": {
+        "start_us": 277,
+        "process_us": 884578,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    },
+    {
+      "run_index": 100,
+      "port": "/dev/tty.usbmodem142403",
+      "baud": 115200,
+      "chunk": 1024,
+      "timeout_s": 10.0,
+      "input_path": "texto.txt",
+      "output_path": "texto.comb",
+      "input_size_bytes": 8192,
+      "transaction_time_us": 2098101,
+      "algorithm_time_us": 884944,
+      "algorithm_breakdown_us": {
+        "start_us": 274,
+        "process_us": 884645,
+        "finish_us": 25
+      },
+      "process_calls": 8192
+    }
+  ],
+  "summary": {
+    "repeat_count": 100,
+    "transaction_time_us": {
+      "mean": 2100302,
+      "min": 2089164,
+      "max": 2219913,
+      "stddev": 17761
+    },
+    "algorithm_time_us": {
+      "mean": 884916,
+      "min": 884826,
+      "max": 885018,
+      "stddev": 37
+    },
+    "algorithm_breakdown_us": {
+      "start_us": {
+        "mean": 275,
+        "min": 274,
+        "max": 277,
+        "stddev": 1
+      },
+      "process_us": {
+        "mean": 884616,
+        "min": 884527,
+        "max": 884719,
+        "stddev": 37
+      },
+      "finish_us": {
+        "mean": 25,
+        "min": 24,
+        "max": 26,
+        "stddev": 1
+      }
+    }
+  }
+}
