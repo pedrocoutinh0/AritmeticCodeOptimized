@@ -7,6 +7,13 @@
  * Configuracao principal para a versao de 4 KB RAM.
  * Para a placa do professor, troque APP_MAX_INPUT_BYTES para 8192.
  */
+/* 1 = comprime g_benchmark_input da flash em loop (medicao de corrente); 0 = modo UART */
+#define APP_BENCHMARK_FROM_FLASH    1u
+/* Pausa entre compressoes no modo flash (ms) */
+#define APP_BENCHMARK_FLASH_PAUSE_MS  1000u
+/* 1 = printf de debug na USART2 (habilita UART tambem no modo flash) */
+#define APP_DEBUG_PRINTF              0u
+
 #define APP_MAX_INPUT_BYTES         8192u
 #define APP_UART_RX_PAYLOAD_MAX     1024u
 #define APP_UART_TX_PAYLOAD_MAX     1024u

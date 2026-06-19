@@ -32,9 +32,11 @@
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
 #include <stdbool.h>
+#include <stdio.h>
 #include <string.h>
 
 #include "arith_encoder.h"
+#include "benchmark_input.h"
 #include "config.h"
 #include "uart_protocol.h"
 
@@ -106,11 +108,24 @@ static void app_handle_frame(const uart_frame_t *frame);
 static uint32_t app_time_now_us(void);
 static void app_profile_reset(void);
 static void app_profile_emit(void);
+static arith_status_t app_output_discard(uint8_t byte, void *user);
+static int app_run_flash_benchmark(uint32_t run_index);
 
 /* USER CODE END PFP */
 
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
+
+#if APP_DEBUG_PRINTF
+int __io_putchar(int ch) {
+  uint8_t byte = (uint8_t)ch;
+  if (HAL_UART_Transmit(&huart2, &byte, 1u, APP_UART_TX_TIMEOUT_MS) != HAL_OK) {
+    return -1;
+  }
+  return ch;
+}
+#endif
+
 static uint32_t app_time_now_us(void) {
   uint32_t tick_before;
   uint32_t tick_after;
@@ -232,6 +247,81 @@ static arith_status_t app_output_emit(uint8_t byte, void *user) {
   }
 
   return ARITH_STATUS_OK;
+}
+
+static arith_status_t app_output_discard(uint8_t byte, void *user) {
+  (void)byte;
+  (void)user;
+  g_total_compressed_size++;
+  return ARITH_STATUS_OK;
+}
+
+static int app_run_flash_benchmark(uint32_t run_index) {
+  uint32_t i;
+
+  if (g_benchmark_input_len > APP_MAX_INPUT_BYTES) {
+#if APP_DEBUG_PRINTF
+    printf("[DBG] run %lu: ERRO input %lu > max %u\r\n",
+           (unsigned long)run_index,
+           (unsigned long)g_benchmark_input_len,
+           (unsigned)APP_MAX_INPUT_BYTES);
+#endif
+    return -1;
+  }
+
+#if APP_DEBUG_PRINTF
+  printf("[DBG] run %lu: inicio compressao (%lu bytes da flash)\r\n",
+         (unsigned long)run_index,
+         (unsigned long)g_benchmark_input_len);
+#endif
+
+  app_reset_session();
+  g_total_compressed_size = 0u;
+
+  if (arith_start(&g_arith, app_output_discard, 0) != ARITH_STATUS_OK) {
+#if APP_DEBUG_PRINTF
+    printf("[DBG] run %lu: ERRO arith_start\r\n", (unsigned long)run_index);
+#endif
+    return -1;
+  }
+
+  for (i = 0u; i < g_benchmark_input_len; i++) {
+    if (arith_process_byte(&g_arith, g_benchmark_input[i]) != ARITH_STATUS_OK) {
+#if APP_DEBUG_PRINTF
+      printf("[DBG] run %lu: ERRO arith_process_byte i=%lu byte=0x%02X\r\n",
+             (unsigned long)run_index,
+             (unsigned long)i,
+             (unsigned)g_benchmark_input[i]);
+#endif
+      app_reset_session();
+      return -1;
+    }
+  }
+
+  if (arith_finish(&g_arith) != ARITH_STATUS_OK) {
+#if APP_DEBUG_PRINTF
+    printf("[DBG] run %lu: ERRO arith_finish\r\n", (unsigned long)run_index);
+#endif
+    app_reset_session();
+    return -1;
+  }
+
+#if APP_DEBUG_PRINTF
+  {
+    uint32_t ratio_percent = 0u;
+    if (g_benchmark_input_len > 0u) {
+      ratio_percent = (g_total_compressed_size * 100u) / g_benchmark_input_len;
+    }
+    printf("[DBG] run %lu: OK in=%lu out=%lu ratio=%lu%%\r\n",
+           (unsigned long)run_index,
+           (unsigned long)g_benchmark_input_len,
+           (unsigned long)g_total_compressed_size,
+           (unsigned long)ratio_percent);
+  }
+#endif
+
+  app_reset_session();
+  return 0;
 }
 
 static void app_handle_frame(const uart_frame_t *frame) {
@@ -422,10 +512,35 @@ int main(void)
   MX_GPIO_Init();
   MX_USART2_UART_Init();
   /* USER CODE BEGIN 2 */
+#if !APP_BENCHMARK_FROM_FLASH
   uart_protocol_init(&g_protocol);
+#endif
   arith_init(&g_arith);
   app_reset_session();
 
+#if APP_DEBUG_PRINTF
+  printf("\r\n[DBG] boot: APP_BENCHMARK_FROM_FLASH=%u pause_ms=%u\r\n",
+         (unsigned)APP_BENCHMARK_FROM_FLASH,
+         (unsigned)APP_BENCHMARK_FLASH_PAUSE_MS);
+#endif
+
+#if APP_BENCHMARK_FROM_FLASH
+  {
+    uint32_t run_index = 0u;
+#if APP_DEBUG_PRINTF
+    printf("[DBG] modo flash: input embutido %lu bytes\r\n",
+           (unsigned long)g_benchmark_input_len);
+#endif
+    while (1) {
+      run_index++;
+      (void)app_run_flash_benchmark(run_index);
+#if APP_DEBUG_PRINTF
+      printf("[DBG] pausa %u ms\r\n", (unsigned)APP_BENCHMARK_FLASH_PAUSE_MS);
+#endif
+      HAL_Delay(APP_BENCHMARK_FLASH_PAUSE_MS);
+    }
+  }
+#else
   /* USER CODE END 2 */
 
   /* Infinite loop */
@@ -448,6 +563,7 @@ int main(void)
     }
   }
   /* USER CODE END 3 */
+#endif
 }
 
 /**
